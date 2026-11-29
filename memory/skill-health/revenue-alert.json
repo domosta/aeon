@@ -1,10 +1,10 @@
 {
   "skill": "revenue-alert",
-  "last_analyzed": "2026-11-26T14:36:43Z",
+  "last_analyzed": "2026-11-29T07:03:05Z",
   "quality_score": 5,
-  "assessment": "Highly accurate, well-structured revenue alert: chain totals, per-protocol spikes, declines, launchpad and newcomer tracking all independently verified against live DefiLlama and CoinGecko endpoints (e.g. ETH total 24h $2,014,876 vs reported $2.015M; Aave V3 ETH $442,496/+284%; Overtime Base $21,885/4.62x; prices match within intraday drift), with cited sources and clear actionable signals.",
+  "assessment": "Substantive, well-structured revenue alert that correctly applies the ≥50% d/d threshold across all three chains, decomposes the ETH decline into identifiable one-off unwinds, separates real spikes from noise-tier low-base bounces, and reports newcomers and launchpad trends—all consistent with the run's DefiLlama source log and the launchpads tracker it updates, with no invented specifics.",
   "flags": [],
-  "avg_score": 4.75,
+  "avg_score": 4.78,
   "history": [
     {
       "date": "2026-11-13",
@@ -59,6 +59,13 @@
       "date": "2026-11-26",
       "score": 5,
       "ts": "2026-11-26T14:36:43Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-11-29",
+      "score": 5,
+      "ts": "2026-11-29T07:03:05Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

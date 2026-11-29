@@ -1,10 +1,10 @@
 {
   "skill": "defi-overview",
-  "last_analyzed": "2026-11-26T14:37:15Z",
-  "quality_score": 5,
-  "assessment": "Complete, well-structured DeFi/macro read; live spot checks (BTC ~$60.7k, ETH $1,701, SOL $71.29, F&G 11/yest 13) confirm the figures are real and accurate, with regime take, conviction reasoning, movers, real-vs-incentive yields, fees, breadth, and prediction markets all covered.",
+  "last_analyzed": "2026-11-29T07:09:02Z",
+  "quality_score": 4,
+  "assessment": "Complete, well-structured one-pass DeFi read whose figures check out against live sources (chains TVL $67.5B vs claimed $67.31B, ETH $36.2B, Base $4.61B, BTC $59,444, F&G 11, Midas RWA USDC 32.05% apyBase) — docked one point for minor logic/formatting slips (a negative fee figure listed under 'fees leaders', undefined 'breadth 6/20', Kalshi counted as DEX volume) and no explicit positions/no-config line.",
   "flags": [],
-  "avg_score": 4.44,
+  "avg_score": 4.4,
   "history": [
     {
       "date": "2026-11-14",
@@ -66,6 +66,13 @@
       "date": "2026-11-26",
       "score": 5,
       "ts": "2026-11-26T14:37:15Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-11-29",
+      "score": 4,
+      "ts": "2026-11-29T07:09:02Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

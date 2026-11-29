@@ -1,69 +1,73 @@
-# Market Context (as of 2026-11-26)
+# Market Context (as of 2026-11-29)
 
-> **Take:** squeeze - BTC +4.7% to $60,741 off a sub-$58k hot-PCE dip with breadth 17/20 green, yet Fear & Greed holds at 11. Conviction: medium.
+> **Take:** risk-off - breadth collapsed to 6/20 green while DEX volume fell 15.5% to $5.46B. Conviction: medium.
 
 ## Signal Snapshot
-- BTC $60,741 (+4.7% 24h, −4.7% 7d) · dominance 58.0% (≈flat 24h)
-- ETH $1,701 (+4.5% 24h, −5.7% 7d) · ETH/BTC 0.0280
-- SOL $71.29 (+6.9% 24h, −4.9% 7d)
-- Total mcap $2.10T (+1.2% 24h as reported) · DEX vol $8.29B 24h (+5.1% 1d)
-- Breadth: 17/20 green 24h · 4/20 green 7d
-- Fear & Greed: 11 (Extreme Fear) - yesterday 13
+- BTC $59,427 (-0.5% 24h, +1.0% 7d) · dominance 57.7% (-0.3pp vs prior snapshot)
+- ETH $1,648.8 (-0.5% 24h, -0.3% 7d) · ETH/BTC 0.0277
+- SOL $70.71 (-0.9% 24h, +2.7% 7d)
+- Total mcap $2.07T (-3.0% 24h as reported) · DEX vol $5.46B 24h (-15.5% 1d)
+- Breadth: 6/20 green 24h · 12/20 green 7d
+- Fear & Greed: 11 (Extreme Fear) - yesterday 10
 
 ## What Changed Since Last Refresh
-- Regime flipped rotation → squeeze: BTC dipped below $58k on the hot PCE print then squeezed +4.7% back to ~$60.7k while F&G held at 11 - price up, sentiment is not.
-- Bitcoin DeFi collateral collapsed: Bitcoin chain TVL −22% 1d ($2.90B → $2.26B), Babylon −29% ($2.44B → $1.74B), Bedrock uniBTC −50% ($222M → $113M).
-- ETF outflow streak extended to seven sessions (Nov 25 −$453M, IBIT −$330M); November cumulative −$5.39B is now the worst month on record (was 4 straight red weeks / −$1.79B week as of the Nov 23 snapshot).
-- DEX 24h volume $6.19B → $8.29B (+34% vs prior snapshot, +5.1% 1d) as the PCE whipsaw drove churn.
-- TVL $70.67B → $68.74B (−2.7% vs prior snapshot).
+- Regime flipped squeeze → risk-off: BTC $60,741 → $59,427 (-2.2% vs prior snapshot) and breadth 17/20 → 6/20 green 24h.
+- TVL $68.74B → $67.31B (-2.1%); DEX 24h volume $8.29B → $5.46B (-34% vs prior snapshot, -15.5% on the day).
+- Bitcoin ETF outflow streak extended to 8 sessions (Nov 27 -$389M, IBIT -$327M); November now -$5.78B, a record month.
+- Bitcoin chain TVL -8.9% 1d to $2.03B (-32.9% 7d); Babylon -38.0% 7d, Bedrock uniBTC -50% 7d.
+- WLFI -7.5% 24h / -60.4% 7d and top CoinGecko trending; USD1 supply -9.9% 1d to $2.56B.
+- Fed Dec +25bp priced 94.5% on Polymarket (was 93.5%); "50+ bps" 1.75%.
+- LayerZero V2 TVL restated $18.22B → $6.82B (data revision; change_1d +0.6%, 7d n/a).
 
 ## Active Narratives
-- **Fed hike repricing / hot PCE** - phase: peak. Evidence: October core PCE +3.3% YoY vs 3.2% expected, headline 3.8%; Dec +25bp priced 93.5% on Polymarket, CME sees two more hikes in early 2027.
-- **Bitcoin ETF outflow streak** - phase: peak. Evidence: 7 straight sessions of net outflows, Nov 25 −$453M; November −$5.39B — worst month on record.
-- **Squeeze / relief rally off Extreme Fear** - phase: emerging. Evidence: BTC +4.7% 24h and breadth 17/20 green while F&G sits at 11 (yesterday 13).
-- **Bitcoin DeFi / restaking unwind** - phase: emerging. Evidence: Bitcoin chain TVL −22% 1d, Babylon −29%, Bedrock uniBTC −50% on the same day.
-- **Privacy bid (ZEC)** - phase: fading. Evidence: ZEC −23.5% 7d (rank 11, $712), though +4.1% 24h.
+- **Bitcoin ETF outflow streak** - phase: peak. Evidence: 8 straight sessions, Nov 27 -$389M (IBIT -$327M), November -$5.78B record.
+- **Fed hike repricing** - phase: peak. Evidence: Dec +25bp YES 94.5%, 50+bp 1.75%; hawkish-Fed selloff risk flagged into Dec 4 payrolls.
+- **Bitcoin DeFi / restaking unwind** - phase: rising. Evidence: Bitcoin chain TVL -8.9% 1d / -32.9% 7d, Babylon -38% 7d.
+- **WLFI / USD1 collapse** - phase: emerging. Evidence: WLFI -60.4% 7d and #1 trending; USD1 supply -9.9% 1d.
+- **Squeeze / relief rally** - phase: fading. Evidence: BTC -2.2% vs Nov 26, breadth 17/20 → 6/20, DEX vol -15.5% 1d.
 
 ## Top DeFi Protocols (TVL, 7d change)
-- LayerZero V2: $18.22B (+2.9%)
-- Lido: $16.56B (−5.8%)
-- Aave V3: $15.46B (+11.0%)
-- Morpho Blue: $9.36B (−6.5%)
-- SSV Network: $9.01B (−6.0%)
+- Lido: $16.04B (-1.0%)
+- Aave V3: $15.24B (+1.8%)
+- Morpho Blue: $9.30B (+0.9%)
+- SSV Network: $8.70B (-2.9%)
+- WBTC: $6.99B (+1.8%)
 
 ## Chain Flow (top 3 by TVL, 7d)
-- Ethereum: $36.79B (−0.3%)
-- Base: $5.01B (−1.3%)
-- Solana: $4.59B (−2.7%)
+- Ethereum: $36.11B (+1.2%)
+- Base: $4.61B (-1.0%)
+- Solana: $4.54B (-1.1%)
 
 ## Stablecoins
-Total: $283.3B (+0.1% 1d, −0.9% 7d). USDT $173.5B · USDC $69.3B · USDe $4.91B · DAI $4.53B · combined share of mcap ~12.0%. USDS was the notable mover: −40% 7d to $3.12B (large redemptions/migration).
+Total: $282.68B (+0.13% 1d, -0.31% 7d). USDT $173.52B · USDC $69.52B · USDe $4.91B · DAI $3.71B · combined share of mcap 12.2%. USD1 was the notable mover: -9.9% 1d to $2.56B; PYUSD -2.2% 1d.
 
 ## Trending (CoinGecko)
-- PEJAK (Pepe Wojak) - rank 935, $0.0141, +242% 24h - memecoin frenzy driving search
-- ZYLO (Zylo Ecosystem) - rank 730, $0.0241, +14.9% 24h - small-cap momentum
-- PENGU (Pudgy Penguins) - rank 127, $0.00444, +10.7% 24h - memecoin beta in the bounce
-- Also trending: VVV (+10.3%, $27.27), MON (+8.4%, $0.0106), PEI, PEARL (+4.9%, $1.98)
+- WLFI (World Liberty Financial) - rank 91, $0.0174, -7.5% 24h - token collapsing, -60% 7d
+- PENGU (Pudgy Penguins) - rank 127, $0.00425, -2.8% 24h - memecoin beta fading
+- LIT (Lighter) - rank 84, -1.0% 24h - perp DEX token in the volume slump
+- Also trending: USD1 (+2.5%, $0.998), MON (-6.0%, $0.0106), HYPE (-0.96%, $63.01)
 
 ## Prediction Markets (Polymarket, top by 24h vol)
 | Market | YES% | 24h Vol | Liquidity |
 |--------|------|---------|-----------|
-| Fed increase 25 bps after Dec 2026 meeting | 93.5% | $0.72m | $1.07m |
-| Fed no change after Dec 2026 meeting | 3.9% | $1.50m | $0.49m |
+| Fed increase 25 bps after Dec 2026 meeting | 94.5% | $0.13m | $1.91m |
+| Fed no change after Dec 2026 meeting | 3.8% | $0.30m | $0.93m |
+| Bitcoin dip to $45,000 by Dec 31, 2026 | 13.0% | $0.13m | $0.12m |
+| Predict.fun FDV above $1B one day after launch | 47.7% | $0.56m | $0.05m |
 
 ## Macro Catalysts (next 48h)
-- Thanksgiving (today): US equity and bond markets are closed and ETF flow reporting pauses - thin liquidity can amplify moves on small order flow; next official flow print is Monday.
-- Hot October PCE (core +3.3% YoY vs 3.2% expected, headline 3.8%): Dec +25bp now ~93.5% priced and CME prices two more hikes (Jan 27 / Mar 17 2027) - the rate-hike regime still caps upside.
-- ETF flows: seven straight outflow sessions and a record −$5.39B November; the first net-inflow day is the cleanest risk-on tell to watch next week.
+- Dec 4 US payrolls: the next hard catalyst - a hot print cements the Dec hike and extends the risk-off; a soft print is the first genuine risk-on trigger.
+- Weekend options expiry + OPEC+ meeting: thin liquidity amplified the Sunday selloff; don't read the weekend dip as a regime change on its own - breadth 6/20 and DEX -15.5% are the real signals.
+- ETF flows: 8 straight outflow sessions and a record -$5.78B November; Monday's print is the first clean read after the holiday pause.
 
 ## Implications for Downstream Skills
-- **token-pick:** treat the bounce as a bear-market squeeze, not a regime change - F&G 11, seven straight ETF-outflow days and TVL −2.3% 7d argue against chasing; if taking beta, prefer ETH/SOL liquidity over Bitcoin-DeFi collateral names.
-- **narrative-tracker:** watch "Bitcoin DeFi unwind" (Bitcoin chain TVL −22% 1d) for an emerging→rising transition, and the squeeze narrative for emerging→rising only if F&G climbs back above 25.
+- **token-pick:** treat the Nov 26 squeeze as failed - 6/20 breadth and F&G 11 argue against chasing beta; avoid Bitcoin-DeFi collateral names (Babylon -38% 7d) and WLFI/USD1 exposure.
+- **narrative-tracker:** watch "Bitcoin DeFi unwind" for rising→peak and "WLFI/USD1 collapse" for emerging→rising; the squeeze narrative is fading, not dead (7d breadth still 12/20).
 
 ## Token Picks Made
 | Date | Token | Price | Thesis |
 |------|-------|-------|--------|
 
 ---
-*Sources - btc/eth: CoinGecko · defi: DeFiLlama · sentiment: alternative.me · markets: Polymarket · catalysts: CoinDesk/The Block (via Exa)*
+*Sources - btc/eth: CoinGecko · defi: DeFiLlama · sentiment: alternative.me · markets: Polymarket · catalysts: CoinDesk/The Block via Exa*
 *Source status: coingecko=ok defillama=ok fng=ok polymarket=ok websearch=ok (websearch via Exa)*

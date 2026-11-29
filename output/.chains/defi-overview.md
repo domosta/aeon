@@ -1,48 +1,41 @@
-⚠️ DeFi Overview - 2026-11-26
+⚠️ DeFi Overview - 2026-11-29
 
-*Crypto - 2026-11-26* - squeeze (conviction medium) | DeFi Mixed: TVL +0.6% but DEX vol +5%, stables flat
+*Crypto - 2026-11-29* - risk-off (conviction medium) | DeFi Mixed: TVL flat, DEX churn spent, stables steady
 
-*Take:* squeeze - BTC +4.7% to $60,741 off a sub-$58k hot-PCE dip, breadth 17/20 green, yet Fear & Greed holds at 11.
-*Conviction:* medium - price and breadth agree; F&G 11, TVL -2.3% 7d and a 7-day ETF-outflow streak disagree.
-*Evidence:* U.S. spot BTC ETFs bled -$453M on Nov 25 (7th straight day) - November -$5.39B is the worst month on record.
-
-*TVL:* $68.74B (+0.6% 24h, -2.3% 7d)
+*TVL:* $67.31B (-0.9% 24h, -0.7% 7d)
 
 *Top chains*
-1. Ethereum - $36.79B (-0.3% 7d)
-2. Base - $5.01B (-1.3% 7d)
-3. Solana - $4.59B (-2.7% 7d)
+1. Ethereum - $36.1B
+2. Base - $4.61B
+3. Solana - $4.54B (-1.5%)
 
-*Movers - chains*
-↓ Bitcoin Chain -22% ($2.90B → $2.26B) - Babylon -29% & Bedrock uniBTC -50% same day
-↓ Monad -8.5% ($0.76B → $0.69B) - no obvious catalyst
-_(no chain up ≥5% among $500M+ TVL today)_
+*Movers*
+↑ Ink +11.7% ($0.46B → $0.51B) - Tydro lending +13.6%, Aave-powered, ~89% of chain TVL
+↓ Bitcoin -8.9% ($2.22B → $2.03B) - no obvious catalyst; BTC-DeFi unwind continues (Babylon -38% 7d)
+↑ Tydro +13.6% ($400M → $454M) - Ink lending ramp; no protocol down ≥10% among $100M+ TVL
 
-*Movers - protocols*
-↑ Aave V4 +20% ($0.74B → $0.89B) - no obvious catalyst
-↓ Babylon Protocol -29% ($2.44B → $1.74B) - Bitcoin restaking collateral unwinding
-
-*Fees leaders (24h, vs 7d avg)*
-1. Tether - $17.1M (flat)
-2. Circle USDC - $6.8M (flat)
-3. Hyperliquid Perps - $4.1M (+1%)
+*Fees leaders (24h)*
+1. Tether - $16.9M (+0.1% 24h)
+2. Circle USDC - $6.8M (+0.3% 24h)
+3. Polymarket US - $4.0M (+3.2% 24h)
+• Hyperliquid perps -$1.5M (-58% 24h), spot vol -78% 7d - perp/DEX churn collapsing
 
 *Fees beating TVL*
-• Uniswap V3 - fees +45% / TVL -4% (7d) - 24h volume +20%
-• Ethena USDe - fees +8078% / TVL flat (7d) - likely new fee reporting, not organic
+• Benqi Staked Avax - fees +446% / TVL -2.5% (7d), small base ($0.09M 24h)
+• Lista Lending - fees +40% / TVL +3.3% (7d), $0.02M 24h
 
-*DEX vol (24h):* $8.29B (+5.1%)  top: Uniswap V3 $1.03B, Aero Slipstream $881M, Uniswap V4 $784M
+*DEX vol (24h):* $5.46B (-15.5%)  top: Kalshi $0.71B, Aero Slipstream $0.57B, Uniswap V4 $0.54B
 
-*Stables:* $283.3B (+0.1%) - USDS -40% 7d (supply down to $3.12B) is the notable move
+*Stables:* $282.7B (+0.1% 1d)  - USD1 -9.9% only notable single-issuer move
 
-*Real yield (sustainable, ≥$10M, filtered; LP pools carry IL risk)*
-• USDC (Midas RWA, ETH) - 32.0% apyBase ($20M TVL)
-• WBTC-USDT (Uniswap V3, ETH) - 30.5% apyBase ($21M TVL)
-• USDC-WETH (Uniswap V3, ETH) - 27.5% apyBase ($46M TVL)
+*Real yield (sustainable, ≥$10M, filtered)*
+• USDC (Midas RWA, ETH) - 32.1% apyBase ($20M TVL)
+• WBTC (Uniswap V3, ETH) - 22.3% apyBase ($30M TVL)
+• APXUSD (Apyx, ETH) - 13.9% apyBase ($126M TVL)
 
 *Incentive yield (points / emissions, ≥$25M)*
-• GTUSDGP (Morpho Blue, Arbitrum) - 9.4% apy, 4.5% via $ARB rewards ($58M TVL)
-• USDS (Sparklend, ETH) - 8.7% apy via $SPK rewards ($153M TVL)
+• SKY (Sky Lending, ETH) - 9.55% apy via $SKY rewards ($421M TVL)
+• USDS (Sparklend, ETH) - 7.86% apy via $SPK rewards ($176M TVL)
 
-*Macro:* BTC $60,741 (+4.7%) / ETH $1,701 (+4.5%) / SOL $71.29 (+6.9%) · F&G 11 (Extreme Fear, yest 13) · breadth 17/20 · hot market: "Fed +25bp Dec" YES 93.5%
+*Macro:* BTC $59,427 (-0.5%) / ETH $1,648.8 (-0.5%) · F&G 11 (Extreme Fear) · breadth 6/20 · hot market: "Fed increase 25 bps after Dec 2026 meeting" YES 94.5%
 _sources: llama_tvl=ok llama_dex=ok llama_fees=ok llama_stables=ok llama_yields=ok coingecko=ok fng=ok polymarket=ok websearch=ok | var: none_

@@ -1,10 +1,10 @@
 {
   "skill": "revenue-alert",
-  "last_analyzed": "2026-11-29T07:03:05Z",
+  "last_analyzed": "2026-12-04T10:14:22Z",
   "quality_score": 5,
-  "assessment": "Substantive, well-structured revenue alert that correctly applies the ≥50% d/d threshold across all three chains, decomposes the ETH decline into identifiable one-off unwinds, separates real spikes from noise-tier low-base bounces, and reports newcomers and launchpad trends—all consistent with the run's DefiLlama source log and the launchpads tracker it updates, with no invented specifics.",
+  "assessment": "Precisely verifiable, well-sourced revenue alert: every DefiLlama protocol/chain figure I re-fetched matches to the dollar, and the BTC crash and NSA post-quantum headlines are confirmed by live APIs and news.",
   "flags": [],
-  "avg_score": 4.78,
+  "avg_score": 4.8,
   "history": [
     {
       "date": "2026-11-13",
@@ -66,6 +66,13 @@
       "date": "2026-11-29",
       "score": 5,
       "ts": "2026-11-29T07:03:05Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-12-04",
+      "score": 5,
+      "ts": "2026-12-04T10:14:22Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

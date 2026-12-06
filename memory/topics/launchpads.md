@@ -3,74 +3,75 @@ title: Launchpad revenue tracker (Base, Robinhood Chain, Ethereum)
 description: Rolling daily revenue for token launchpads across Base, Robinhood Chain and Ethereum from DefiLlama, with trend notes. Used by revenue-alert to detect breakouts and decay.
 tags: [launchpad, base, robinhood-chain, ethereum, revenue, defillama]
 resource: https://defillama.com/fees
-timestamp: 2026-12-04T10:12:00Z
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # Launchpad Revenue Tracker
 
 Daily protocol revenue (USD, DefiLlama `dataType=dailyRevenue`) for every protocol categorised
-`Launchpad` / `NFT Launchpad` on the three monitored chains. Snapshot below is **2026-12-04 ~10:12 UTC**
+`Launchpad` / `NFT Launchpad` on the three monitored chains. Snapshot below is **2026-12-06**
 (24h vs prior 24h, rolling window). Update on each `revenue-alert` run — newest snapshot wins, older snapshots stay in git history for trend.
 
-> Context: 2026-12-04 is a crypto-wide crash day (BTC ~$50.4k, 2-year low; $2.0–2.8B liquidations), so most chain revenue is inflated. Launchpad lines are largely unaffected (they track launches, not trading volume).
+> Context: 2026-12-03/04 was a crypto-wide crash day (BTC ~$50.4k, 2-year low; $2.0–2.8B liquidations). Two days on, the RH launchpad book has fully given back its Dec 4 bump and Base/ETH are flat-to-down — launchpad revenue tracks launches, not trading volume.
 
 ## Robinhood Chain (every launchpad here is new)
 
 | Protocol | 24h | prev | chg | 7d avg | 30d total | Trend |
 |---|---|---|---|---|---|---|
-| Pons V2 | $12,844 | $11,849 | +8% | $14,735 | $578,100 | **Still #1, ~59% of tracked RH launchpad revenue.** Path: $43.7k (Nov 6) → $8.7k (Nov 22) → $19.7k (Nov 26) → $11.3k (Nov 29) → **$12.8k (Dec 4)**. 0.87× 7d avg; holding just above the ~$8k regime-change trigger |
-| StonkBrokers Safe Launch | $5,363 | $0 | NA | $766 | $17,439 | **NEW #2 (~24%)** — dormant ~2 weeks (7d ago $0.3), printed $5.4k today; 1y $175.8k means prior bursts. Spiky |
-| Pons V1 | $1,660 | $799 | +107% | $1,297 | $43,884 | 1.28× avg |
-| Binance Alpha | $1,375 | $711 | +93% | $1,101 | $37,372 | 1.25× avg |
-| Frontier | $187 | $62 | +201% | $103 | $5,249 | Micro bounce, 1.82× avg |
-| Coinbarrel | $102 | $64 | +57% | $47 | $890 | Micro |
-| Flap sh | $98 | $95 | +3% | $128 | $4,854 | Micro, fading |
-| o1 Launchpad (RH) | $88 | $27 | +217% | $40 | $1,895 | Micro bounce |
-| v4.fun | $42 | $60 | −30% | $58 | $1,255 | Micro |
-| QHooks | $41 | $26 | +57% | $36 | $1,243 | Micro |
-| GlazeCorp Launchpad | $37 | $35 | +4% | $39 | $2,211 | Listed Nov 5, never got traction |
-| Hookers | $35 | $20 | +77% | $11 | $165 | Micro |
-| token.select | $23 | $9 | +147% | $10 | $660 | Micro |
-| LetsCash | $11 | $13 | −11% | $8 | $381 | Micro |
-| clanker (RH) | $8 | $1 | +475% | $7 | $989 | Micro |
-| Bags | $8 | $12 | −29% | $22 | $406 | Micro |
-| **63 more lines** | <$1 | — | — | <$1 | — | Empty / idle (Sushi Launchpad, EasyA Kickstart, Pez Family, EscapeHub, +~58 more) |
+| Pons V2 | $6,554 | $9,265 | −29% | $12,503 | $508,947 | **Still #1 (~65% of tracked RH launchpad revenue) but now BELOW the ~$8k regime trigger.** Path: $43.7k (Nov 6) → $8.7k (Nov 22) → $19.7k (Nov 26) → $11.3k (Nov 29) → $12.8k (Dec 4) → **$6.6k (Dec 6)**. 0.52× 7d avg |
+| Pons V1 | $1,445 | $706 | +105% | $1,346 | $42,572 | 1.07× avg |
+| Statics Protocol | $955 | $594 | +61% | $477 | $3,338 | **NEW #3 — newest launchpad, all-time ≈ 30d ($3.3k).** Listed <2 weeks, 2.0× its 7d avg. Watch |
+| Binance Alpha | $730 | $800 | −9% | $1,054 | $39,023 | 0.69× avg |
+| Flap sh | $91 | $74 | +22% | $125 | $4,197 | Micro, fading |
+| Frontier | $49 | $69 | −29% | $110 | $4,314 | Micro |
+| Solauncher | $32 | $0 | NA | $0 | $0 | **Brand-new first print (30d $0).** Dust — watch only |
+| GlazeCorp Launchpad | $31 | $35 | −11% | $38 | $1,598 | Listed Nov 5, never got traction |
+| o1 Launchpad (RH) | $26 | $29 | −12% | $41 | $1,777 | Micro |
+| QHooks | $20 | $25 | −20% | $28 | $1,288 | Micro |
+| token.select | $15 | $9 | +75% | $10 | $540 | Micro |
+| v4.fun | $14 | $42 | −67% | $41 | $1,276 | Micro |
+| Coinbarrel | $13 | $386 | −97% | $103 | $1,240 | One-off rolled off |
+| clanker (RH) | $11 | $6 | +73% | $7 | $922 | Micro |
+| LetsCash | $8 | $4 | +132% | $9 | $276 | Micro |
+| StonkBrokers Safe Launch | $0 | $0 | NA | $766 | $17,439 | **Dormant again** — the Dec 4 $5.4k print was a one-day event (1y $175.8k of prior bursts) |
+| **~70 more lines** | <$1 | — | — | <$1 | — | Empty / idle (Sushi Launchpad, EasyA Kickstart, Pez Family, EscapeHub, +~66 more) |
 
 ## Base (older cohort)
 
 | Protocol | 24h | prev | chg | 7d avg | 30d total | Trend |
 |---|---|---|---|---|---|---|
-| o1 Launchpad | $970 | $5,840 | −84% | $1,547 | $67,890 | **0.63× avg — collapsed again** after a Nov 29–Dec 2 bounce |
-| Binance Alpha | $703 | $213 | +230% | $238 | $10,500 | 2.96× avg |
-| clanker | $677 | $455 | +48% | $1,516 | $71,025 | 0.45× avg — Base's largest line still well below trend |
-| Umia | $107 | $87 | +22% | $92 | $25,073 | Micro |
-| BaseStonk | $47 | $80 | −42% | $111 | $5,473 | Micro |
-| ZORA Coins | $19 | $17 | +11% | $18 | $632 | Micro |
-| Ape.Store | $14 | $0 | — | $2 | $42 | Micro |
-| manifold.xyz (NFT) | $4 | $0 | — | $10 | $263 | Micro |
-| **33 more lines** | <$1 | — | — | <$1 | — | Empty / idle (PinkSale, Fjord V2, Printr, Basecamp, EscapeHub, +~28 more) |
+| o1 Launchpad | $1,062 | $2,216 | −52% | $2,482 | $70,875 | 0.43× avg — still Base's largest line but fading |
+| clanker | $1,057 | $903 | +17% | $1,489 | $50,530 | 0.71× avg |
+| Binance Alpha | $226 | $602 | −62% | $348 | $9,841 | 0.65× avg |
+| Flap sh | $94 | $0 | — | $22 | $1,353 | Micro bounce |
+| BaseStonk | $72 | $152 | −53% | $116 | $5,345 | Micro |
+| ZORA Coins | $51 | $28 | +82% | $25 | $596 | Micro |
+| Umia | $26 | $651 | −96% | $181 | $20,973 | Faded |
+| **~36 more lines** | <$1 | — | — | <$1 | — | Empty / idle (PinkSale, Fjord V2, Printr, Basecamp, EscapeHub, +~31 more) |
 
 ## Ethereum
 
 | Protocol | 24h | prev | chg | 7d avg | 30d total | Trend |
 |---|---|---|---|---|---|---|
-| Stockereum | $3,017 | $1,611 | +87% | $2,259 | $59,079 | 1.34× avg — recovered from the Nov 29 crash |
-| Binance Alpha | $2,033 | $1,208 | +68% | $1,070 | $42,168 | 1.90× avg |
-| manifold.xyz (NFT) | $25 | $38 | −35% | $81 | $1,822 | Micro |
-| **21 more lines** | <$1 | — | — | <$1 | — | Empty / idle (PinkSale, Juicebox V1, clanker, GraFun, +~17 more) |
+| Binance Alpha | $1,327 | $773 | +72% | $1,466 | $43,627 | 0.91× avg — back on top |
+| Stockereum | $915 | $1,066 | −14% | $1,546 | $54,284 | 0.59× avg — continuing to fade |
+| manifold.xyz (NFT) | $22 | $45 | −51% | $83 | $1,808 | Micro |
+| fusi.ng | $2 | $0 | — | $3 | $114 | Micro |
+| **~20 more lines** | <$1 | — | — | <$1 | — | Empty / idle (PinkSale, Juicebox V1, clanker, GraFun, +~16 more) |
 
 ## Read
 
-- **No genuine breakout successor across all three chains.** 63 of 85 RH launchpad lines, 33 of 43 Base, and 21 of 24 ETH still print <$1/day. Over five weeks of new listings have produced nothing beyond Pons V2 (RH) and, now, StonkBrokers Safe Launch (RH).
-- **Pons V2 held above the ~$8k regime-change trigger** ($12.8k, +8% d/d, 0.87× its 7d avg). It is ~59% of tracked RH launchpad revenue; adding StonkBrokers Safe Launch, the RH launchpad book is ~83% two lines.
-- **StonkBrokers Safe Launch is the only new signal** — a StonkBrokers-suite RH launchpad that was dormant (~$0.3/day a week ago) and printed $5,363 today (1y $175.8k, so prior bursts exist). Watch whether it repeats.
-- **Base's o1 has collapsed again** (−84% d/d to $970, 0.63× avg) and clanker sits at 0.45× avg. ETH's Stockereum/Binance Alpha recovered modestly but remain sub-$3k.
-- **Watch trigger:** a new line crossing ~$2k/day with a 7d avg under $500 (genuine breakout), or Pons V2 falling below ~$8k/day (regime change for Robinhood Chain activity). Neither hit this run.
+- **The Dec 4 StonkBrokers Safe Launch spike was a one-day print.** It is back to $0 today (7d avg $766), so it was not a new recurring RH launchpad. The temporary #2 slot is gone.
+- **Pons V2 has fallen below the ~$8k regime-change trigger** ($6.55k, −29% d/d, 0.52× its 7d avg) — the first time since the Nov 22 dip. RH launchpad book total is down to ~$10.0k (from ~$21.9k on Dec 4). Watch whether this is decay or a one-day drop.
+- **Statics Protocol is the only genuine new launchpad signal** — ~$3.3k all-time (all in the last ~2 weeks), $955 today (+61%), now RH #3. Small but ramping.
+- **Solauncher** (RH) printed its first revenue ($32) — dust, but newly tracked.
+- **Base and ETH launchpads remain flat-to-decaying.** Base o1 −52%, clanker +17% but 0.71× avg, Umia faded to $26. ETH Stockereum keeps sliding (0.59× avg); Binance Alpha bounced (+72%) but is still 0.91× avg. Nothing above ~$1.3k/day.
+- **Breakout watch:** a line crossing ~$2k/day with a 7d avg under $500, or Pons V2 recovering above ~$8k/day.
 
 ## Launchpad totals (rough, 24h)
 
 | Chain | Tracked launchpad revenue | Largest line |
 |---|---|---|
-| Robinhood Chain | ~$21,943 | Pons V2 $12,844 (~59%) |
-| Ethereum | ~$5,075 | Stockereum $3,017 (~59%) |
-| Base | ~$2,544 | o1 Launchpad $970 |
+| Robinhood Chain | ~$10,007 | Pons V2 $6,554 (~65%) |
+| Base | ~$2,591 | o1 Launchpad $1,062 |
+| Ethereum | ~$2,266 | Binance Alpha $1,327 (~59%) |

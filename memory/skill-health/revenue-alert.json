@@ -1,10 +1,10 @@
 {
   "skill": "revenue-alert",
-  "last_analyzed": "2026-12-04T10:14:22Z",
+  "last_analyzed": "2026-12-06T13:51:00Z",
   "quality_score": 5,
-  "assessment": "Precisely verifiable, well-sourced revenue alert: every DefiLlama protocol/chain figure I re-fetched matches to the dollar, and the BTC crash and NSA post-quantum headlines are confirmed by live APIs and news.",
+  "assessment": "Accurate, well-structured revenue alert with all key figures verified against the live DefiLlama API, clear movers, launchpad tracking, newcomers, and actionable watch-list.",
   "flags": [],
-  "avg_score": 4.8,
+  "avg_score": 4.82,
   "history": [
     {
       "date": "2026-11-13",
@@ -73,6 +73,13 @@
       "date": "2026-12-04",
       "score": 5,
       "ts": "2026-12-04T10:14:22Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 5,
+      "ts": "2026-12-06T13:51:00Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

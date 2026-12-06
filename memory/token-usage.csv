@@ -45,3 +45,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-04,revenue-alert,openrouter/deepseek/deepseek-v4.1-flash,90587,30549,1336344,0
 2026-12-06,revenue-alert,openrouter/deepseek/deepseek-v4.1-flash,62358,19674,1259200,0
 2026-12-06,flovia,openrouter/deepseek/deepseek-v4.1-flash,55667,14338,312392,0
+2026-12-06,defi-overview,openrouter/deepseek/deepseek-v4.1-flash,246621,36433,2582784,0

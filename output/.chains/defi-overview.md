@@ -1,48 +1,39 @@
-⚠️ Crypto - 2026-12-04
+*Crypto - 2026-12-06* - squeeze (conviction medium) | DeFi Sideways: TVL flat +0.4%, DEX vol +3.3%, stables -0.05%
 
-*Crypto - 2026-12-04* - capitulation (conviction high) | DeFi Mixed: TVL -6.5%, DEX vol +118%, stables flat
+**Take:** BTC +8.9% to $45,910 - its sharpest day since Feb 6 - after OpenAI/Anthropic defused the quantum-crypto scare (BTC bottomed at $40,797, lowest since Jan 2024). But F&G is still 8 (Extreme Fear) and 7d breadth is just 2/20: this is a short squeeze ($174M shorts liquidated in 4h; OI +4.7%), not a trend.
 
-*TVL:* $62.25B (-6.5% 24h, -8.4% 7d)
+*TVL:* $57.9B (+0.4% 24h, -13.8% 7d)
 
 *Top chains*
-1. Ethereum - $33.99B (-5.8%)
-2. Solana - $4.36B (-5.5%)
-3. Base - $4.10B (-11.0%)
+1. Ethereum - $31.8B
+2. Solana - $4.12B (+3.5%)
+3. Tron - $3.69B (-2.5%)
 
-*Movers*
-↓ Bitcoin -24.9% ($0.87B → $0.65B) - BTC-collateral unwind; price -6.3% amplifies the USD drop
-↑ Nexus BTC +14.6% ($263M → $302M) - BTC-yield flight, no obvious other catalyst
-↓ Babylon -33.3% ($3.44B → $2.29B) - restaking unwind as the quantum scare hits BTC DeFi
+*Movers* (no chain cleared the ±5% filter)
+↑ Lorenzo enzoBTC +13.7% ($0.26B → $0.29B) - marks up with the BTC rebound off $40.8k
+↓ Grove Finance -12.2% ($0.86B → $0.76B) - no obvious catalyst
 
 *Fees leaders (24h)*
-1. Tether - $17.1M (flat)
-2. Hyperliquid Perps - $11.7M (+336% 1d)
-3. Circle USDC - $6.8M (flat)
+1. Tether - $17.1M (flat vs 7d avg)
+2. Aave V3 - $11.5M (1.7× 7d avg; liquidation demand)
+3. Hyperliquid Perps - $6.9M (1.2× 7d avg)
 
 *Fees beating TVL*
-• Aave V3 - fees +345% / TVL -13.3% (7d) - borrowing demand spiking as deposits flee
-• Morpho Blue - fees +936% / TVL -8.0% (7d) - same forced-deleveraging bid
+• Aave V3 - fees +1,019% / TVL -15.8% (7d) - liquidation-driven borrowing
+• Uniswap V3 - fees +664% / TVL -13.3% (7d) - crash turnover, not organic
 
-*DEX vol (24h):* $14.89B (+118%)  top: Uniswap V3 $2.89B, Uniswap V4 $1.63B, Aero $1.15B
+*DEX vol (24h):* $15.0B (+3.3%)  top: Uniswap V3 $2.0B, Uniswap V4 $1.3B, PancakeSwap $0.95B
 
-*Stables:* $279.9B (-0.5%) - USD1 -7.7% 1d the only notable single-issuer move
+*Stables:* $279.6B (-0.05% 1d, -0.65% 7d) - USDf -12.7% and USDS -4.3% the only big single-issuer moves
 
 *Real yield (sustainable, ≥$10M, filtered)*
-• STUSDS (Sky, ETH) - 25.0% apyBase ($188M)
-• USDC (Midas RWA, ETH) - 18.3% apyBase ($20M)
-• APXUSD (Apyx, ETH) - 14.0% apyBase ($121M)
-_excluded: WBTC-USDT 41.9% / USDC-WETH 38.7% Uniswap fee spikes (IL-risk, 1-day crash artifact)_
+• Uniswap V3 USDC-WETH (Ethereum) - 37.9% apyBase ($52M TVL) - crash-elevated LP fees
+• Curve CRVUSD-CBBTC (Ethereum) - 19.7% apyBase ($13M TVL)
+• Uniswap V3 WBTC-USDT (Ethereum) - 19.5% apyBase ($23M TVL)
 
 *Incentive yield (points / emissions, ≥$25M)*
-• SKY (Sky lending, ETH) - 14.1% apy via $SKY rewards ($284M)
-• PYUSD (Kamino, SOL) - 9.6% apy via $PYUSD rewards ($103M)
+• Morpho Blue GTUSDGP (Arbitrum) - 10.7% apy via $ARB rewards ($52M TVL)
+• Sky Lending SKY (Ethereum) - 10.3% apy via $SKY rewards ($391M TVL)
 
-*Narratives*
-• Capitulation/deleveraging - peak: BTC -18.3% 7d, F&G 6, 3/20 green 7d
-• AI/quantum encryption fear - emerging: NSA+tech warning; QRL +24%, ZEC +25%
-• Bitcoin ETF outflow - peak: Dec 3 -$715.6M, biggest since May
-• Fed hawkish - peak: ≥25bp priced, 50bp tail 4.55%, NFP today
-• Zcash/privacy - rising: ZEC +25% 24h, #10 by mcap
-
-*Macro:* BTC $50,365 (-6.3%) / ETH $1,545 (+0.5%) · F&G 6 (Extreme Fear) · breadth 12/20 · mcap $1.81T (-5.5%) · hot market: "BTC dips to $45k by Dec 31" YES 49.8%
+*Macro:* BTC $45,910 (+8.9%) / ETH $1,414 (+9.4%) · F&G 8 (Extreme Fear) · breadth 18/20 green 24h (2/20 on 7d) · hot market: "BTC dips to $40,000 by Dec 31" YES 54%; Fed 25bp hike Dec 10 YES 97%
 _sources: llama_tvl=ok llama_dex=ok llama_fees=ok llama_stables=ok llama_yields=ok coingecko=ok fng=ok polymarket=ok websearch=ok | var: none_

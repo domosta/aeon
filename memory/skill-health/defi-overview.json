@@ -1,10 +1,10 @@
 {
   "skill": "defi-overview",
-  "last_analyzed": "2026-12-04T10:11:36Z",
+  "last_analyzed": "2026-12-06T13:52:29Z",
   "quality_score": 4,
-  "assessment": "Comprehensive one-pass crypto read covering TVL, chains, movers, fees, DEX volume, stables, filtered yields, narratives, macro, Fear & Greed, and prediction markets with sourced status line; internally consistent and well-structured.",
+  "assessment": "Substantive, well-structured DeFi overview covering TVL, chains, movers, fees, DEX vol, stables, real/incentive yields, F&G, breadth, and prediction markets, with a coherent short-squeeze regime take and cited source status; verifiable-sounding and complete, though lacking external source URLs.",
   "flags": [],
-  "avg_score": 4.36,
+  "avg_score": 4.33,
   "history": [
     {
       "date": "2026-11-14",
@@ -80,6 +80,13 @@
       "date": "2026-12-04",
       "score": 4,
       "ts": "2026-12-04T10:11:36Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 4,
+      "ts": "2026-12-06T13:52:29Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

@@ -1,74 +1,73 @@
-# Market Context (as of 2026-12-06)
+# Market Context (as of 2026-12-13)
 
-> **Take:** squeeze - BTC +8.9% to $45,910 (sharpest day since Feb 6) after OpenAI/Anthropic defused the quantum scare, but F&G is still 8 (Extreme Fear). Conviction: medium.
+> **Take:** chop - BTC flat at $47,870 with only 9/20 top caps green, and F&G pinned at 7 despite a +5.5% 7d TVL rebound. Conviction: low.
 
 ## Signal Snapshot
-- BTC $45,910 (+8.9% 24h, -21.1% 7d) · dominance 54.6% (-1.1pp vs prior snapshot)
-- ETH $1,413.83 (+9.4% 24h, -12.2% 7d) · ETH/BTC 0.0308
-- SOL $60.35 (+10.1% 24h, -12.7% 7d)
-- Total mcap $1.69T (+3.5% 24h) · DEX vol $14.97B 24h (+3.3%)
-- Breadth: 18/20 green 24h · 2/20 green 7d
-- Fear & Greed: 8 (Extreme Fear) - yesterday 9
+- BTC $47,870 (-0.5% 24h, +4.1% 7d) · dominance 55.2% (+0.6pp vs prior snapshot)
+- ETH $1,482 (+0.5% 24h, +4.5% 7d) · ETH/BTC 0.03096
+- SOL $57.60 (-0.7% 24h, -5.2% 7d)
+- Total mcap $1.74T (flat 24h, +2.9% vs prior snapshot) · DEX vol $3.85B 24h (-37.8% 1d)
+- Breadth: 9/20 green 24h · 6/20 green 7d
+- Fear & Greed: 7 (Extreme Fear) - yesterday 7
 
 ## What Changed Since Last Refresh
-- Regime flipped capitulation → squeeze: BTC bottomed at $40,797 (lowest since Jan 2024) then ran +10.4% intraday - the sharpest day since Feb 6 - after OpenAI and Anthropic said AI-found weaknesses in cryptography are not an immediate threat (Dec 5). BTC still -8.8% vs the Dec 4 snapshot ($50,365).
-- F&G 6 → 8 (still Extreme Fear); 24h breadth 12/20 → 18/20 green, but 7d breadth 3/20 → 2/20.
-- TVL $62.25B → $57.9B (-6.9% vs snapshot); DEX 24h volume $14.89B → $14.97B, holding crash-level turnover.
-- ETF: Dec 4 net outflow $535.7M (IBIT -$528.4M); week ended Dec 4 -$1.80B, the largest since Feb 2025; ether funds out a 14th straight session.
-- Fed: a Dec 10 25bp hike is now ~97% priced (no-change just 1.5%) - the hawkish leg is the dominant macro risk into next week.
-- Polymarket: "BTC dips to $40,000 by Dec 31" 54.1%, up from the prior file's "$45k 49.8% / $50k 91.4%"; "reach $50,000 in December" now 68.5%.
-- Short squeeze mechanics: $4.34B liquidated in the selloff ($2.48B BTC); $173.9M of shorts liquidated in 4h on the rebound; BTC open interest +4.69%.
+- Regime flipped squeeze → chop: BTC $45,910 → $47,870 (+4.3%) but 24h is flat (-0.5%) and 24h breadth collapsed 18/20 → 9/20 green.
+- F&G 8 → 7 (still Extreme Fear) - sentiment never confirmed the bounce.
+- TVL $57.91B → $59.67B (rebuilding: -6.9% on Dec 6 to +5.5% 7d now); DEX 24h volume $14.97B → $3.85B (-74% 7d) - crash-level turnover fully drained.
+- ETF six-week outflow streak snapped: +$570.9M week (Dec 7-11), first positive since late Oct, but Friday was -$197.2M and Fidelity FBTC (+$606.1M) carried the whole group.
+- Fed hiked 25bp on Dec 9 to 4.00-4.25% (12-0); median 2027 dot rose to 4.6% (~two more hikes), and a Jan-2027 hike is 76% priced.
+- Polymarket: "BTC dips to $40,000 by Dec 31" 54.1% → 26%.
 
 ## Active Narratives
-- **AI/quantum crypto scare → relief** - phase: fading. Evidence: BTC +10.4% (sharpest day since Feb 6) after OpenAI/Anthropic called the findings no immediate threat; QRL +0.8% 24h vs +24% on Dec 3.
-- **Capitulation bounce / short squeeze** - phase: emerging. Evidence: $4.34B liquidations in the selloff; $173.9M shorts liquidated in 4h on the rebound; open interest +4.69%.
-- **Privacy (Zcash/Monero)** - phase: rising. Evidence: ZEC +14.4% 7d (+1.9% 24h) against BTC -21.1% 7d; ZEC #11 mcap, XMR #17.
-- **Fed hike into Dec 10** - phase: peak. Evidence: 25bp-hike market YES 97.05%; no-change 1.5%.
-- **Oversold L1 bounce** - phase: emerging. Evidence: STRK +67.9%, CKB +34.3%, ALGO +20.2% 24h off crash lows.
+- **Fed hawkish repricing → relief** - phase: rising. Evidence: 25bp hike delivered Dec 9 (4.00-4.25%), Jan-2027 25bp-hike odds 76%, BTC +4.1% 7d off the $40.8k low.
+- **ETF flow reversal** - phase: emerging. Evidence: +$570.9M week (Dec 7-11) after a six-week, -$7.78B drain; but Friday -$197.2M and one fund (FBTC) supplied it all.
+- **Post-crash turnover collapse** - phase: emerging. Evidence: DEX 24h volume $3.85B, -74% 7d; Uniswap V3 -89.5% 7d, Uniswap V4 -80.4% 7d.
+- **Privacy split (Monero up, Zcash down)** - phase: fading (for ZEC). Evidence: XMR +16.6% 7d (rank 14) against ZEC -10.3% 7d (vs +14.4% 7d on Dec 6).
+- **Narrow majors-led bounce** - phase: emerging. Evidence: BTC +4.1% / ETH +4.5% 7d, but only 6/20 top caps green on 7d.
 
 ## Top DeFi Protocols (TVL, 7d change)
-- Lido Liquid Staking: $13.61B (-13.0%)
-- Aave V3: $12.72B (-15.8%)
-- Morpho Blue: $7.89B (-14.4%)
-- SSV Network: $7.30B (-16.5%)
-- LayerZero V2: $6.74B (-1.0%)
+- Lido Liquid Staking: $14.29B (+3.6%)
+- Aave V3: $12.64B (+1.3%)
+- Morpho Blue: $8.48B (+6.5%)
+- SSV Network: $7.52B (+1.1%)
+- LayerZero V2: $6.94B (+3.0%)
 
 ## Chain Flow (top 3 by TVL, 7d)
-- Ethereum: $31.77B (-11.9%)
-- Solana: $4.12B (-9.9%)
-- Tron: $3.69B (-13.8%)
+- Ethereum: $32.29B (+5.4%)
+- Solana: $4.01B (-0.7%)
+- Tron: $3.93B (+8.2%)
 
 ## Stablecoins
-Total: $279.6B (-0.05% 1d, -0.65% 7d). USDT $171.80B · USDC $68.70B · USDe $4.62B · USDS $3.66B · combined share of mcap ~14.7%. Single-issuer moves: USDf -12.7% 1d, USDS -4.3% 1d, USDD -3.9% 1d, RLUSD -1.8%; GHO +23.9% ($304M).
+Total: $282.7B (+1.33% 7d). USDT $172.32B · USDC $69.69B · USDe $4.73B · USDS $4.13B · combined share of mcap ~14.4%. Single-issuer moves: U (United Stables) +2.3% 1d, USDe +1.2% 1d, USDD +1.4% 1d; USDS +13.1% 7d.
 
 ## Trending (CoinGecko)
-- STRK (Starknet) - rank 89, +67.9% 24h - oversold L1 snap-back off the crash
-- ALGO (Algorand) - rank 59, +20.2% 24h - same oversold-old-L1 bid
-- BTC (Bitcoin) - rank 1, +8.5% 24h - the bounce itself; #1 trending
-- Also: CKB +34.3%, XMR +19.0%, NEAR +10.0%, ZEC +1.5%, QRL +0.8%; QTC -26.3%.
+- INIT (Initia) - rank 375, +53.9% 24h - low-cap one-day spike, no mcap leader
+- PI (Pi Network) - rank 78, +14.8% 24h - speculative rotate
+- HYPE (Hyperliquid) - rank 10, +2.2% 24h - holding a $14.6B mcap while most alts fade
+- Also: PENGU (rank 139), TAO +0.4%, ALGO -4.4%, QTC -6.3%.
 
-## Prediction Markets (Polymarket, top by 24h vol)
+## Prediction Markets (Polymarket, top crypto/macro by 24h vol)
 | Market | YES% | 24h Vol | Liquidity |
 |--------|------|---------|-----------|
-| Will Satoshi move any Bitcoin in 2026 | 5.0% | $8.40m | $0.25m |
-| Fed increase 25bps after Dec 2026 meeting | 97.1% | $0.28m | $1.09m |
-| Will Bitcoin dip to $40,000 by Dec 31, 2026 | 54.1% | $0.23m | $0.12m |
-| Will Bitcoin dip to $35,000 by Dec 31, 2026 | 23.1% | $0.24m | $0.12m |
-| Will Bitcoin reach $50,000 in December | 68.5% | $0.01m | $0.06m |
+| Fed increase rates 25bps after Jan 2027 meeting | 76% | $0.24m | $0.79m |
+| Will Bitcoin dip to $40,000 by Dec 31, 2026 | 26% | $0.06m | $0.13m |
+| Will Bitcoin dip to $35,000 by Dec 31, 2026 | 10% | $0.13m | $0.15m |
+| Will Bitcoin be above $48,000 on Dec 13 | 23% | $0.10m | $0.04m |
+| Will Bitcoin dip to $46,000 (Dec 7-13) | 9% | $0.11m | $0.03m |
 
 ## Macro Catalysts (next 48h)
-- Fed Dec 10 decision: 25bp hike ~97% priced. An explicit "one-and-done" signal is the only realistic risk-on trigger; more hawkish guidance extends the drawdown.
-- Quantum-fear unwind durability: the OpenAI/Anthropic clarification drove the squeeze and removed the crash trigger - watch whether the bid holds once short covering exhausts (funding still only +0.03%).
-- ETF flows: the Dec 5 print (not yet out) is the first clean institutional read since the -$1.80B week; a further large outflow caps the bounce.
+- Record weekly losing streak on the line: a Sunday close below $46,492 would mark a 10th straight down week (longest ever); BTC sits ~$1.3k above it - a close above gives the first weekly green in ten.
+- ETF flow reversal is fragile: Friday -$197.2M wiped most of the week's +$571M; next week's daily prints (and whether anyone other than FBTC buys) decide if it holds.
+- Hawkish Fed tail: median 2027 dot 4.6% and Jan-2027 hike 76% priced - any dovish Fed-speak is the only realistic risk-on trigger; weekend liquidity is thin.
 
 ## Implications for Downstream Skills
-- **token-pick:** treat the +9% day as a short-squeeze, not a trend - favor liquid majors/resilient names (ZEC, HYPE, SOL beta) into the Fed; avoid chasing +35-68% oversold spikes (STRK, ALGO, CKB).
-- **narrative-tracker:** watch "AI/quantum crypto scare" for fading→dead and "privacy (ZEC/Monero)" for rising→peak; the oversold-L1 bounce is likely a 1-2 day flash.
+- **token-pick:** favor liquid majors (BTC/ETH) over alts while 7d breadth is 6/20; do not chase low-cap trending spikes (INIT +54%).
+- **narrative-tracker:** watch "ETF flow reversal" for emerging→rising if next week's prints stay positive; watch "privacy" for a ZEC-fading / XMR-rising split.
 
 ## Token Picks Made
 | Date | Token | Price | Thesis |
 |------|-------|-------|--------|
 
 ---
-*Sources - btc/eth: CoinGecko · defi: DeFiLlama · sentiment: alternative.me · markets: Polymarket · catalysts: Exa (Investing.com, altcoinbuzz, crypto.news, cryptowatchdesk, Farside)*
+*Sources - btc/eth: CoinGecko · defi: DeFiLlama · sentiment: alternative.me · markets: Polymarket · catalysts: Exa (The Block, Farside, CoinDesk)/FX Leaders*
 *Source status: coingecko=ok defillama=ok fng=ok polymarket=ok websearch=ok*

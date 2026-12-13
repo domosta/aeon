@@ -1,39 +1,46 @@
-*Crypto - 2026-12-06* - squeeze (conviction medium) | DeFi Sideways: TVL flat +0.4%, DEX vol +3.3%, stables -0.05%
+ℹ️ DeFi Overview - 2026-12-13
 
-**Take:** BTC +8.9% to $45,910 - its sharpest day since Feb 6 - after OpenAI/Anthropic defused the quantum-crypto scare (BTC bottomed at $40,797, lowest since Jan 2024). But F&G is still 8 (Extreme Fear) and 7d breadth is just 2/20: this is a short squeeze ($174M shorts liquidated in 4h; OI +4.7%), not a trend.
+*Crypto - 2026-12-13* - chop (conviction low) | DeFi Mixed: TVL creeping up on collapsed turnover, stables flat
 
-*TVL:* $57.9B (+0.4% 24h, -13.8% 7d)
+*Take:* chop - BTC flat at $47,870 with only 9/20 top caps green and F&G pinned at 7 despite a +5.5% 7d TVL rebound. Conviction: low - price/TVL point up 7d, breadth + DEX volume disagree.
+
+*TVL:* $59.7B (+0.8% 24h, +5.5% 7d)
 
 *Top chains*
-1. Ethereum - $31.8B
-2. Solana - $4.12B (+3.5%)
-3. Tron - $3.69B (-2.5%)
+1. Ethereum - $32.29B (+5.4% 7d)
+2. Solana - $4.01B (-0.7%)
+3. Tron - $3.93B (+8.2%)
 
-*Movers* (no chain cleared the ±5% filter)
-↑ Lorenzo enzoBTC +13.7% ($0.26B → $0.29B) - marks up with the BTC rebound off $40.8k
-↓ Grove Finance -12.2% ($0.86B → $0.76B) - no obvious catalyst
+*Movers*
+_no chain cleared the ±5% 1d bar (biggest: Ink +3.1%)_
+↑ WBTC +82.3% ($5.64B) - no obvious catalyst; one-day print with BTC flat (likely a tracking change)
+↑ Stellar DeFi Hub +11.5% ($0.13B) - Soroban DeFi ramp, +138% 7d
+↓ Hyperliquid Spot Orderbook -14.9% ($0.12B) - turnover drain mirrors the DEX collapse
+↓ Re (RWA) -10.8% ($0.27B) - down 35.5% 7d
 
 *Fees leaders (24h)*
-1. Tether - $17.1M (flat vs 7d avg)
-2. Aave V3 - $11.5M (1.7× 7d avg; liquidation demand)
-3. Hyperliquid Perps - $6.9M (1.2× 7d avg)
+1. Tether - $16.8M (flat vs 7d avg)
+2. Circle USDC - $6.9M (flat)
+3. Polymarket US - $3.0M (102% of 7d avg)
 
 *Fees beating TVL*
-• Aave V3 - fees +1,019% / TVL -15.8% (7d) - liquidation-driven borrowing
-• Uniswap V3 - fees +664% / TVL -13.3% (7d) - crash turnover, not organic
+• Rocket Pool - fees +206% / TVL +3.6% (7d) - demand outrunning deposits
+• Tornado Cash - fees +156% / TVL -13.6% (7d)
 
-*DEX vol (24h):* $15.0B (+3.3%)  top: Uniswap V3 $2.0B, Uniswap V4 $1.3B, PancakeSwap $0.95B
+*DEX vol (24h):* $3.85B (-37.8% 1d)  top: Aero Slipstream $485M, Uniswap V4 $381M, Uniswap V3 $334M
 
-*Stables:* $279.6B (-0.05% 1d, -0.65% 7d) - USDf -12.7% and USDS -4.3% the only big single-issuer moves
+*Stables:* $282.7B (+1.3% 7d) - U +2.3%, USDe +1.2% 1d only notable moves
 
-*Real yield (sustainable, ≥$10M, filtered)*
-• Uniswap V3 USDC-WETH (Ethereum) - 37.9% apyBase ($52M TVL) - crash-elevated LP fees
-• Curve CRVUSD-CBBTC (Ethereum) - 19.7% apyBase ($13M TVL)
-• Uniswap V3 WBTC-USDT (Ethereum) - 19.5% apyBase ($23M TVL)
+*Real yield (sustainable, >=$10M, filtered)*
+• stUSDS (Sky, ETH) - 38.7% apyBase ($88M TVL)
+• USDC (Midas RWA, ETH) - 26.1% apyBase ($20M TVL)
+• sUSDU (Unitas, BSC) - 17.0% apyBase ($35M TVL)
 
-*Incentive yield (points / emissions, ≥$25M)*
-• Morpho Blue GTUSDGP (Arbitrum) - 10.7% apy via $ARB rewards ($52M TVL)
-• Sky Lending SKY (Ethereum) - 10.3% apy via $SKY rewards ($391M TVL)
+*Incentive yield (points / emissions, >=$25M)*
+• SKY (Sky Lending, ETH) - 10.9% apy, 100% from $SKY emissions ($370M TVL)
+• PYUSD (Sentora, Solana) - 8.3% apy, ~53% rewards ($100M TVL)
 
-*Macro:* BTC $45,910 (+8.9%) / ETH $1,414 (+9.4%) · F&G 8 (Extreme Fear) · breadth 18/20 green 24h (2/20 on 7d) · hot market: "BTC dips to $40,000 by Dec 31" YES 54%; Fed 25bp hike Dec 10 YES 97%
+*Macro:* BTC $47,870 (-0.5%) / ETH $1,482 (+0.5%) · F&G 7 (Extreme Fear) · breadth 9/20 · hot market: "Fed 25bp hike after Jan 2027" YES 76%
+
+*Catalysts:* Fed hiked 25bp Dec 9 (4.00-4.25%, 12-0); ETFs snapped a six-week outflow streak (+$571M week, but -$197M Friday); a Sunday close below $46,492 would be a record 10th straight losing week.
 _sources: llama_tvl=ok llama_dex=ok llama_fees=ok llama_stables=ok llama_yields=ok coingecko=ok fng=ok polymarket=ok websearch=ok | var: none_

@@ -1,10 +1,10 @@
 {
   "skill": "flovia",
-  "last_analyzed": "2026-12-06T13:51:10Z",
+  "last_analyzed": "2026-12-13T15:52:13Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured Flovia/Nansen wallet leaderboard (25 addresses across spot + perp boards) with disclosed window caveat, internally consistent PnL/ROI figures, a delta vs the recorded 2026-12-04 run, and useful market-maker-vs-directional nuance; verifiable and on-job, though more data-dump than deep insight.",
+  "assessment": "Substantive, well-structured live Nansen/Flovia leaderboard pull with 29 real-looking addresses, explicit window caveat (30d vs 20d), provider-truncation note, and a clear unrealized-PnL risk warning; verifiable internal consistency between the 2026-11-23→2026-12-13 range and the run date.",
   "flags": [],
-  "avg_score": 4.36,
+  "avg_score": 4.33,
   "history": [
     {
       "date": "2026-11-13",
@@ -80,6 +80,13 @@
       "date": "2026-12-06",
       "score": 4,
       "ts": "2026-12-06T13:51:10Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 4,
+      "ts": "2026-12-13T15:52:13Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

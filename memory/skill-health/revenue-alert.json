@@ -1,10 +1,10 @@
 {
   "skill": "revenue-alert",
-  "last_analyzed": "2026-12-06T13:51:00Z",
+  "last_analyzed": "2026-12-13T15:51:49Z",
   "quality_score": 5,
-  "assessment": "Accurate, well-structured revenue alert with all key figures verified against the live DefiLlama API, clear movers, launchpad tracking, newcomers, and actionable watch-list.",
+  "assessment": "Substantive, well-sourced revenue-alert run: chain totals, per-protocol ≥50% alerts, absolute spikes, a correctly-excluded data anomaly, newcomer and launchpad tracking — nearly every cited figure independently reproduces from the DefiLlama API.",
   "flags": [],
-  "avg_score": 4.82,
+  "avg_score": 4.83,
   "history": [
     {
       "date": "2026-11-13",
@@ -80,6 +80,13 @@
       "date": "2026-12-06",
       "score": 5,
       "ts": "2026-12-06T13:51:00Z",
+      "harness": "pi",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 5,
+      "ts": "2026-12-13T15:51:49Z",
       "harness": "pi",
       "model": "openrouter/deepseek/deepseek-v4.1-flash"
     }

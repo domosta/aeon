@@ -1,44 +1,79 @@
-⚠️ Revenue Alert - 2026-12-06
+⚠️ Revenue Alert - 2026-12-13
 
-# Revenue Alert - 2026-12-06
+# Revenue Alert - 2026-12-13
 
-**Ethereum fee revenue stays hot two days after the Dec 3-4 crash; Base and Robinhood have normalised back below trend.** Sources: DefiLlama `/overview/fees/{base,robinhood,ethereum}?dataType=dailyRevenue`, rolling 24h vs prior 24h. All `http=200`.
+DefiLlama `overview/fees/{base,ethereum,robinhood}?dataType=dailyRevenue` (protocol revenue) + fees. Rolling 24h vs `total48hto24h`. All `http=200`.
 
-## Chain totals (24h revenue)
+## Chain totals - broad drawdown, no chain-level alert
 
-| Chain | 24h | d/d | vs 7d avg | 30d |
-|---|---|---|---|---|
-| Ethereum | **$9.79M** | **+27%** | **2.13×** | $78.3M |
-| Base | $1.03M | −12% | 1.37× | $19.8M |
-| Robinhood | $0.23M | −38% | 0.84× | $8.41M |
+| Chain | 24h revenue | Δ d/d | 7d avg | ×avg | 24h fees | Δ d/d |
+|---|---|---|---|---|---|---|
+| Ethereum | $1.20M | −12.4% | $2.42M | **0.49×** | $5.96M | −14.6% |
+| Base | $396.3k | −20.6% | $595k | 0.67× | $1.05M | −17.8% |
+| Robinhood Chain | $144.3k | −19.0% | $177.6k | 0.81× | $624k | −8.6% |
 
-ETH is the story: still 2.1× its 7-day average, driven by the same post-liquidation cluster (Aave V3 $1.88M, Titan Builder $1.47M, L1 base fee $1.02M, Sky $518k, CoWSwap $442k, Defi Saver $302k). Base's own chain line ($891k) is 87% of its total, so ex-chain Base activity is weak. RH is broadly down, with no ≥$2k risers.
+No chain moved ≥50% d/d, but **Ethereum revenue is running at half its recent average** and Base at two-thirds - the post-crash elevation keeps bleeding off. The signal is in single protocols and the launchpad book, not the chains.
 
-## Movers ≥50% d/d
-
-**Ethereum**
-- **Usual USD0** (RWA) $69k → **$176k (+154%, 6.7× avg)** - the cleanest organic-looking spike; not a liquidation line.
-- **Uniswap V3** $109k → $223k (+104%, 1.9× avg); **Lido** $67k → $133k (+97%, 1.6× avg).
-- **LI.FI Bridge Aggregator** $3.5k → $56k (+1,494%, 5.1× avg); **Spark Liquidity Layer** $0 → $51k (2.9× avg).
-- Lumpy one-offs: **Metronome Synth** $241 → $68k, **Frankencoin** $478 → $16.5k, **Threshold thUSD** $135 → $7.1k, **Mantle Restaking** $272 → $6.7k, **Convex** $889 → $5.4k. Small bases - treat as noise, not demand.
-- Also up: ether.fi $47k (+105%), Coinbase Wrapped Staked ETH $14k (+129%), Liquid Collective $10k (+200%), Lombard LBTC $7.9k (+168%), deBridge $5.2k (+367%).
+## Alerts - revenue ≥50% d/d (≥$800 floor)
 
 **Base**
-- **Collector Crypt** (Physical TCG) $57k → **$85k (+50%, 1.5× avg)** - now solidly Base's #2 line behind the chain itself.
-- **deBridge** $12k → $35k (+180%, 2.9× avg); **Overtime** (Prediction Market) $0 → $18k; **Top.Market** (TCG) $1.1k → $11k (+982%).
-- Declines: **Aero Slipstream** $395k → $182k (−54%, normalising to 0.70× avg); CoWSwap −78%, Aero Basic −61%, Veranta −51%.
+- **Bankr $10,066 (+3,742%, 4.87× 7d avg)** - the % is a low-base artifact (prior day $262), but the *level* is real: its prior two prints were $7.3k (Dec 10) and $3.8k (Dec 11). Base token-launch fees + interface; combined all-chain $11.5k. **Cleanest Base spike.**
+- **Coinbase Commerce $12,459 (+415%, 2.70×)** - payments rail, 30d $116k. Lumpy but recurring.
+- **MetaMask Wallet $5,818 (+273%, 2.20×)** - swap fees; twinned with the ETH line below.
+- **Aeon $1,313 (+500%, 2.87×)** - AI-agents category (unrelated to this framework). Small but steep.
+- clanker $2,056 (+84%, 1.14×), GeckoTerminal $1,723 (+335%), PRED $927 (+255%), BaseStonk $496 (+464%).
 
-**Robinhood** - nothing up ≥50% at size. Everything rolling over: Lighter Perps $64k (−31%), Arcus Perps $52k (−43%), Uniswap V3 $12k (−54%), The Standard Reserve $5.3k (−79%), fomo Wallet $2.9k (−52%).
+**Ethereum** - all risers are *below* their 7d avg, so treat as low-base noise unless they repeat:
+- MetaMask Wallet $40,501 (+53%, 0.96×), Tornado Cash $21,091 (+106%, 0.60×, privacy), Defi Saver $11,076 (+197%, 0.26×), tBTC $10,478 (+298%, 2.19×), Quasar Builder $7,837 (+127%), Tokenlon $5,717 (+199%), Convex $5,074 (+396%, 0.27×), Resupply $2,228 (+393%), Aave V2 $2,498 (+196%). Rocket Pool $2,833 "from $3" is a gap artifact.
 
-## Launchpads (older + new)
+**Robinhood Chain** - modest absolute, broad base:
+- Ramses CL V2 $3,354 (+54%), MetaMask Wallet $2,111 (+75%), Collector Crypt $1,902 (+113%), Pons V1 $1,747 (+94%), Binance Alpha $1,402 (+140%), Opensea Seaport $1,230 (+112%).
 
-- **RH total ~$10.0k** (was ~$21.9k on Dec 4). **Pons V2 $6,554 (−29%, 0.52× 7d avg) - now below the ~$8k regime-change trigger**, first time since Nov 22. Pons V1 $1,445 (+105%). **Statics Protocol $955 (+61%) is the new #3** - ~$3.3k all-time, listed <2 weeks, the only ramping newcomer.
-- **StonkBrokers Safe Launch is back to $0** - the Dec 4 $5.4k was a one-day print, not a new recurring line.
-- **Base total ~$2.6k**: o1 $1,062 (−52%), clanker $1,057 (+17%, 0.71× avg), Binance Alpha $226 (−62%). **ETH total ~$2.3k**: Binance Alpha $1,327 (+72%), Stockereum $915 (−14%, 0.59× avg).
-- **New:** Solauncher (RH) first print $32 - dust, watch only.
+## Absolute spikes (≥$5k and ≥3× 7d avg)
 
-## Newcomers
-- **Statics Protocol** (RH launchpad) - the only interesting new launchpad; $955/day and rising.
-- **wstO Vault** (RH, Yield) $1,267/day, ~3 days old; **Venus Core Pool** (ETH, Lending) $3,050, newly tracked. Both small.
+| Protocol | Chain | 24h | ×7d avg | Note |
+|---|---|---|---|---|
+| Bankr | Base | $10,066 | 4.87× | See above - real level, misleading %. |
+| **OKX Swap** | Robinhood | $7,041 | **21.7×** | **Brand-new aggregator's first real print** (30d = all-time = $2,272). Watch. |
 
-**Watch next run:** (1) does ETH hold >2× its 7d avg or mean-revert, (2) Pons V2 vs the $8k trigger, (3) Statics Protocol follow-through, (4) Collector Crypt/deBridge on Base.
+## ⚠️ Data anomaly - ignore
+
+**Goldstein G-Funds (RH, Indexes):** fees print **$3.07M** vs 7d fees $8,494 and revenue of just **$248**. Practically impossible - a bad price/adapter print, not real flow. It does not roll into the $624k RH fee total. Excluded.
+
+## Interesting newcomers
+
+- **Pons V3 (Robinhood launchpad) - the standout.** 30d = all-time = **$8,945**, so it launched *this week*. 24h **$3,238 (+28%, 2.53× avg)** = ~36% of its lifetime revenue in one day. New generation: **no bonding curve** - the full 1B supply goes straight into a Uniswap v4 pool with liquidity locked forever, plus an opening snipe tax (up to 99%, decays ~4s). Running *alongside* Pons V2. ([Fury docs](https://docs.fury.bot/docs/robinhood/pons-v3), [Pons docs](https://docs.ponsfamily.com/developers/overview))
+- **OKX Swap (RH, DEX aggregator)** - first real print ($7,041, 21.7× avg).
+- **Collector Crypt (Base, Physical TCG)** - 24h $127,937; 30d $1.65M vs all-time $1.74M (**95% of lifetime revenue in 30d**). Now **Base's #1 revenue line**, ahead of Aero.
+- wstO Vault (RH, Yield, $53.8k/30d), Gacha TCG (Base, $209k/30d), Metric V1 (Dexs on all three chains).
+
+## Launchpads - old cohort + new (24h)
+
+**Robinhood - total ~$17,840, up ~78% vs ~$10.0k on Dec 6.** The book bounced and the Pons family is 89% of it.
+
+| Protocol | 24h | prev | Δ | 7d avg | ×avg | 30d |
+|---|---|---|---|---|---|---|
+| Pons V2 | $10,714 | $12,181 | −12% | $10,507 | 1.02× | $419k |
+| **Pons V3 (new)** | **$3,238** | $2,536 | **+28%** | $1,278 | **2.53×** | $8.9k |
+| Pons V1 | $1,747 | $902 | +94% | $1,009 | 1.73× | $30.8k |
+| Binance Alpha | $1,402 | $584 | +140% | $826 | 1.70× | $31.9k |
+| Statics Protocol | $256 | $151 | +70% | $419 | 0.61× | $40.5k |
+| StonkBrokers Safe Launch | $0 | $0 | - | $0 | - | $5.4k |
+
+**Base - total ~$5,413 (vs ~$2.6k Dec 6).** o1 Launchpad $2,499 (0.38× avg, fading), clanker $2,056 (+84%, 1.14×), BaseStonk $496 (+464%, 5.07× micro-bounce), Binance Alpha $299.
+
+**Ethereum - total ~$1,708 (vs ~$2.3k).** Stockereum $906 (0.35× avg, still sliding), Binance Alpha $763, manifold.xyz $39.
+
+- **Pons V2 recovered above the ~$8k regime trigger** ($10.7k, 1.02× its own avg) - the Dec 6 dip was a one-day drop, not decay.
+- **Statics Protocol is now cooling** (0.61× its 7d avg) - the "only ramping newcomer" from Dec 6 has flattened; **Pons V3 has taken that role.**
+- StonkBrokers Safe Launch confirmed $0 again - Dec 4's $5.4k was a one-off.
+
+## Read
+
+1. **Pons V3 is the story** - a brand-new, curve-less Pons launchpad doing ~$3.2k/day in its first week and 2.5× its average. Watch whether it keeps taking share from V2 or just splits the Pons book.
+2. **RH launchpad book is back to ~$17.8k**, +78% w/w, entirely Pons-driven.
+3. **Base has a genuine fee uptick** (Bankr + Coinbase Commerce + MetaMask) but on small absolute numbers.
+4. **Chain-level revenue is broadly below trend** (ETH 0.49×, Base 0.67×) - risk-off, not a spike regime.
+5. Ignore the Goldstein G-Funds $3.07M fee print - bad data.
+
+*Sources: [DefiLlama Revenue (Base)](https://defillama.com/revenue/chain/base), [RH fees](https://defillama.com/fees/chain/robinhood-chain), [Pons protocol](https://defillama.com/protocol/pons), [Fury docs](https://docs.fury.bot/docs/robinhood/pons-v3).*
